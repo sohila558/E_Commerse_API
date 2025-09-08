@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCoreForBeginners", "AspNetCoreForBeginners\AspNetCoreForBeginners.csproj", "{62F34CD4-6603-4E54-A061-D16332A34480}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62F34CD4-6603-4E54-A061-D16332A34480}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62F34CD4-6603-4E54-A061-D16332A34480}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62F34CD4-6603-4E54-A061-D16332A34480}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62F34CD4-6603-4E54-A061-D16332A34480}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D114E37C-B6C6-4CA4-9FBD-34982C86A95B}
+	EndGlobalSection
+EndGlobal

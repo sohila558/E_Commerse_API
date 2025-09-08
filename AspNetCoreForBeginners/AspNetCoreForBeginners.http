@@ -1,0 +1,6 @@
+@AspNetCoreForBeginners_HostAddress = http://localhost:5139
+
+GET {{AspNetCoreForBeginners_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
